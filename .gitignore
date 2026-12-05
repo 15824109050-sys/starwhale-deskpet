@@ -1,0 +1,15 @@
+.vs/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+.agent-tmp/
+publish/
+raw/
+__pycache__/
+src/StarWhaleDeskPet/Assets/*/actions/*
+!src/StarWhaleDeskPet/Assets/whale/actions/sip_tea.webp
+!src/StarWhaleDeskPet/Assets/whale/actions/yawn_stretch.webp
+!src/StarWhaleDeskPet/Assets/astra/actions/sip_tea.webp
+!src/StarWhaleDeskPet/Assets/astra/actions/look_curious.webp
